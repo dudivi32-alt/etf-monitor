@@ -1,13 +1,13 @@
 {
   "0050": {
-    "date": "2026/12/15",
+    "date": "2026/12/16",
     "holdings": [
       {
         "code": "2330",
         "name": "台積電",
-        "quantity": 682547332,
-        "zhang": 682547,
-        "weight": 60.04,
+        "quantity": 685351012,
+        "zhang": 685351,
+        "weight": 59.52,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -15,9 +15,9 @@
       {
         "code": "2454",
         "name": "聯發科",
-        "quantity": 41185680,
-        "zhang": 41185,
-        "weight": 6.08,
+        "quantity": 41355080,
+        "zhang": 41355,
+        "weight": 6.24,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -25,9 +25,9 @@
       {
         "code": "2317",
         "name": "鴻海",
-        "quantity": 341152155,
-        "zhang": 341152,
-        "weight": 3.09,
+        "quantity": 342557295,
+        "zhang": 342557,
+        "weight": 3.12,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -35,9 +35,9 @@
       {
         "code": "2308",
         "name": "台達電",
-        "quantity": 53937224,
-        "zhang": 53937,
-        "weight": 2.18,
+        "quantity": 54159424,
+        "zhang": 54159,
+        "weight": 2.26,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -45,8 +45,8 @@
       {
         "code": "3711",
         "name": "日月光投控",
-        "quantity": 92703624,
-        "zhang": 92703,
+        "quantity": 93085324,
+        "zhang": 93085,
         "weight": 1.97,
         "is_financial": false,
         "item_type": "stock",
@@ -55,9 +55,9 @@
       {
         "code": "2383",
         "name": "台光電",
-        "quantity": 8112468,
-        "zhang": 8112,
-        "weight": 1.27,
+        "quantity": 8145908,
+        "zhang": 8145,
+        "weight": 1.32,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -65,9 +65,9 @@
       {
         "code": "2881",
         "name": "富邦金",
-        "quantity": 233098977,
-        "zhang": 233098,
-        "weight": 1.2,
+        "quantity": 234058837,
+        "zhang": 234058,
+        "weight": 1.23,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -75,29 +75,29 @@
       {
         "code": "2891",
         "name": "中信金",
-        "quantity": 494357033,
-        "zhang": 494357,
-        "weight": 1.2,
+        "quantity": 496392913,
+        "zhang": 496392,
+        "weight": 1.17,
         "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2303",
-        "name": "聯電",
-        "quantity": 325878479,
-        "zhang": 325878,
-        "weight": 1.14,
-        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
         "code": "1303",
         "name": "南亞",
-        "quantity": 137673401,
-        "zhang": 137673,
-        "weight": 1.13,
+        "quantity": 138240121,
+        "zhang": 138240,
+        "weight": 1.16,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "quantity": 327220699,
+        "zhang": 327220,
+        "weight": 1.16,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -105,9 +105,9 @@
       {
         "code": "2882",
         "name": "國泰金",
-        "quantity": 266553126,
-        "zhang": 266553,
-        "weight": 1.06,
+        "quantity": 267650706,
+        "zhang": 267650,
+        "weight": 1.04,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -115,9 +115,9 @@
       {
         "code": "2345",
         "name": "智邦",
-        "quantity": 13970425,
-        "zhang": 13970,
-        "weight": 0.97,
+        "quantity": 14028065,
+        "zhang": 14028,
+        "weight": 1.03,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -125,9 +125,9 @@
       {
         "code": "3037",
         "name": "欣興",
-        "quantity": 36852724,
-        "zhang": 36852,
-        "weight": 0.91,
+        "quantity": 37004524,
+        "zhang": 37004,
+        "weight": 0.95,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -135,9 +135,9 @@
       {
         "code": "3017",
         "name": "奇鋐",
-        "quantity": 8939220,
-        "zhang": 8939,
-        "weight": 0.87,
+        "quantity": 8975960,
+        "zhang": 8975,
+        "weight": 0.91,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -145,8 +145,8 @@
       {
         "code": "2382",
         "name": "廣達",
-        "quantity": 73906158,
-        "zhang": 73906,
+        "quantity": 74210198,
+        "zhang": 74210,
         "weight": 0.84,
         "is_financial": false,
         "item_type": "stock",
@@ -155,9 +155,9 @@
       {
         "code": "2887",
         "name": "台新新光金",
-        "quantity": 654719498,
-        "zhang": 654719,
-        "weight": 0.84,
+        "quantity": 657416478,
+        "zhang": 657416,
+        "weight": 0.83,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -165,9 +165,9 @@
       {
         "code": "2412",
         "name": "中華電",
-        "quantity": 106695698,
-        "zhang": 106695,
-        "weight": 0.81,
+        "quantity": 107134598,
+        "zhang": 107134,
+        "weight": 0.8,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -175,9 +175,9 @@
       {
         "code": "2885",
         "name": "元大金",
-        "quantity": 320538534,
-        "zhang": 320538,
-        "weight": 0.78,
+        "quantity": 321858094,
+        "zhang": 321858,
+        "weight": 0.76,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -185,9 +185,9 @@
       {
         "code": "2884",
         "name": "玉山金",
-        "quantity": 446679440,
-        "zhang": 446679,
-        "weight": 0.74,
+        "quantity": 448518640,
+        "zhang": 448518,
+        "weight": 0.72,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -195,9 +195,9 @@
       {
         "code": "2886",
         "name": "兆豐金",
-        "quantity": 330485105,
-        "zhang": 330485,
-        "weight": 0.68,
+        "quantity": 331845365,
+        "zhang": 331845,
+        "weight": 0.67,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -205,8 +205,18 @@
       {
         "code": "2327",
         "name": "國巨*",
-        "quantity": 44007004,
-        "zhang": 44007,
+        "quantity": 44188064,
+        "zhang": 44188,
+        "weight": 0.64,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "quantity": 2248223,
+        "zhang": 2248,
         "weight": 0.64,
         "is_financial": false,
         "item_type": "stock",
@@ -215,9 +225,9 @@
       {
         "code": "2357",
         "name": "華碩",
-        "quantity": 18857290,
-        "zhang": 18857,
-        "weight": 0.59,
+        "quantity": 18934950,
+        "zhang": 18934,
+        "weight": 0.6,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -225,49 +235,19 @@
       {
         "code": "2890",
         "name": "永豐金",
-        "quantity": 378863134,
-        "zhang": 378863,
-        "weight": 0.59,
+        "quantity": 380671044,
+        "zhang": 380671,
+        "weight": 0.57,
         "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "quantity": 2238983,
-        "zhang": 2238,
-        "weight": 0.59,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2883",
-        "name": "凱基金",
-        "quantity": 440035507,
-        "zhang": 440035,
-        "weight": 0.52,
-        "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "3231",
-        "name": "緯創",
-        "quantity": 84401888,
-        "zhang": 84401,
-        "weight": 0.52,
-        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
         "code": "6669",
         "name": "緯穎",
-        "quantity": 8657602,
-        "zhang": 8657,
-        "weight": 0.52,
+        "quantity": 8693242,
+        "zhang": 8693,
+        "weight": 0.56,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -275,19 +255,39 @@
       {
         "code": "3653",
         "name": "健策",
-        "quantity": 2431405,
-        "zhang": 2431,
-        "weight": 0.51,
+        "quantity": 2441305,
+        "zhang": 2441,
+        "weight": 0.53,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "1216",
-        "name": "統一",
-        "quantity": 138398033,
-        "zhang": 138398,
-        "weight": 0.48,
+        "code": "3231",
+        "name": "緯創",
+        "quantity": 84749268,
+        "zhang": 84749,
+        "weight": 0.52,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "quantity": 441847867,
+        "zhang": 441847,
+        "weight": 0.51,
+        "is_financial": true,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2408",
+        "name": "南亞科",
+        "quantity": 36209801,
+        "zhang": 36209,
+        "weight": 0.47,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -295,39 +295,29 @@
       {
         "code": "2892",
         "name": "第一金",
-        "quantity": 313213600,
-        "zhang": 313213,
+        "quantity": 314502360,
+        "zhang": 314502,
         "weight": 0.47,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "6446",
-        "name": "藥華藥",
-        "quantity": 8778426,
-        "zhang": 8778,
-        "weight": 0.47,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2880",
-        "name": "華南金",
-        "quantity": 259650599,
-        "zhang": 259650,
+        "code": "1216",
+        "name": "統一",
+        "quantity": 138966513,
+        "zhang": 138966,
         "weight": 0.46,
-        "is_financial": true,
+        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
         "code": "2301",
         "name": "光寶科",
-        "quantity": 54676408,
-        "zhang": 54676,
-        "weight": 0.45,
+        "quantity": 54901468,
+        "zhang": 54901,
+        "weight": 0.46,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -335,49 +325,39 @@
       {
         "code": "3008",
         "name": "大立光",
-        "quantity": 2621812,
-        "zhang": 2621,
-        "weight": 0.45,
+        "quantity": 2632592,
+        "zhang": 2632,
+        "weight": 0.46,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "2408",
-        "name": "南亞科",
-        "quantity": 36061521,
-        "zhang": 36061,
-        "weight": 0.44,
+        "code": "6446",
+        "name": "藥華藥",
+        "quantity": 8814726,
+        "zhang": 8814,
+        "weight": 0.46,
         "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2880",
+        "name": "華南金",
+        "quantity": 260719139,
+        "zhang": 260719,
+        "weight": 0.44,
+        "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
         "code": "2360",
         "name": "致茂",
-        "quantity": 10297468,
-        "zhang": 10297,
-        "weight": 0.43,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "quantity": 1533788,
-        "zhang": 1533,
-        "weight": 0.37,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2395",
-        "name": "研華",
-        "quantity": 12885717,
-        "zhang": 12885,
-        "weight": 0.37,
+        "quantity": 10339708,
+        "zhang": 10339,
+        "weight": 0.41,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -385,9 +365,29 @@
       {
         "code": "2344",
         "name": "華邦電",
-        "quantity": 86465079,
-        "zhang": 86465,
-        "weight": 0.36,
+        "quantity": 86821039,
+        "zhang": 86821,
+        "weight": 0.38,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2395",
+        "name": "研華",
+        "quantity": 12938737,
+        "zhang": 12938,
+        "weight": 0.38,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2059",
+        "name": "川湖",
+        "quantity": 1539948,
+        "zhang": 1539,
+        "weight": 0.37,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -395,9 +395,9 @@
       {
         "code": "2603",
         "name": "長榮",
-        "quantity": 30467241,
-        "zhang": 30467,
-        "weight": 0.33,
+        "quantity": 30592201,
+        "zhang": 30592,
+        "weight": 0.32,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -405,9 +405,9 @@
       {
         "code": "5880",
         "name": "合庫金",
-        "quantity": 300803630,
-        "zhang": 300803,
-        "weight": 0.33,
+        "quantity": 302038490,
+        "zhang": 302038,
+        "weight": 0.32,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -415,8 +415,8 @@
       {
         "code": "2368",
         "name": "金像電",
-        "quantity": 9724927,
-        "zhang": 9724,
+        "quantity": 9764967,
+        "zhang": 9764,
         "weight": 0.27,
         "is_financial": false,
         "item_type": "stock",
@@ -425,8 +425,8 @@
       {
         "code": "3665",
         "name": "貿聯-KY",
-        "quantity": 4996888,
-        "zhang": 4996,
+        "quantity": 5017348,
+        "zhang": 5017,
         "weight": 0.27,
         "is_financial": false,
         "item_type": "stock",
@@ -435,29 +435,9 @@
       {
         "code": "4958",
         "name": "臻鼎-KY",
-        "quantity": 22071415,
-        "zhang": 22071,
-        "weight": 0.26,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "3045",
-        "name": "台灣大",
-        "quantity": 39604938,
-        "zhang": 39604,
-        "weight": 0.23,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "4904",
-        "name": "遠傳",
-        "quantity": 49617625,
-        "zhang": 49617,
-        "weight": 0.23,
+        "quantity": 22162275,
+        "zhang": 22162,
+        "weight": 0.27,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -465,9 +445,29 @@
       {
         "code": "2449",
         "name": "京元電子",
-        "quantity": 31962222,
-        "zhang": 31962,
-        "weight": 0.21,
+        "quantity": 32093562,
+        "zhang": 32093,
+        "weight": 0.22,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3045",
+        "name": "台灣大",
+        "quantity": 39767518,
+        "zhang": 39767,
+        "weight": 0.22,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "4904",
+        "name": "遠傳",
+        "quantity": 49821785,
+        "zhang": 49821,
+        "weight": 0.22,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -475,9 +475,9 @@
       {
         "code": "7769",
         "name": "鴻勁",
-        "quantity": 1587772,
-        "zhang": 1587,
-        "weight": 0.18,
+        "quantity": 1594152,
+        "zhang": 1594,
+        "weight": 0.19,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -485,8 +485,8 @@
       {
         "code": "8046",
         "name": "南電",
-        "quantity": 6999023,
-        "zhang": 6999,
+        "quantity": 7027843,
+        "zhang": 7027,
         "weight": 0.15,
         "is_financial": false,
         "item_type": "stock",
@@ -495,8 +495,8 @@
       {
         "code": "6505",
         "name": "台塑化",
-        "quantity": 32255624,
-        "zhang": 32255,
+        "quantity": 32387624,
+        "zhang": 32387,
         "weight": 0.1,
         "is_financial": false,
         "item_type": "stock",
@@ -525,17 +525,17 @@
         "contract_month": "202701"
       }
     ],
-    "aum": "23,353.30 億"
+    "aum": "22,830.34 億"
   },
   "0056": {
-    "date": "2026/12/15",
+    "date": "2026/12/16",
     "holdings": [
       {
         "code": "1303",
         "name": "南亞",
-        "quantity": 283235992,
-        "zhang": 283235,
-        "weight": 7.72,
+        "quantity": 284079307,
+        "zhang": 284079,
+        "weight": 7.97,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -543,9 +543,9 @@
       {
         "code": "2880",
         "name": "華南金",
-        "quantity": 776684915,
-        "zhang": 776684,
-        "weight": 4.58,
+        "quantity": 776002820,
+        "zhang": 776002,
+        "weight": 4.33,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -553,19 +553,9 @@
       {
         "code": "2890",
         "name": "永豐金",
-        "quantity": 833179142,
-        "zhang": 833179,
-        "weight": 4.34,
-        "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2886",
-        "name": "兆豐金",
-        "quantity": 596879403,
-        "zhang": 596879,
-        "weight": 4.1,
+        "quantity": 835102742,
+        "zhang": 835102,
+        "weight": 4.14,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -573,19 +563,29 @@
       {
         "code": "2357",
         "name": "華碩",
-        "quantity": 38108747,
-        "zhang": 38108,
-        "weight": 3.97,
+        "quantity": 38225692,
+        "zhang": 38225,
+        "weight": 4.03,
         "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "quantity": 594685733,
+        "zhang": 594685,
+        "weight": 4.0,
+        "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
         "code": "2603",
         "name": "長榮",
-        "quantity": 108056696,
-        "zhang": 108056,
-        "weight": 3.9,
+        "quantity": 108382736,
+        "zhang": 108382,
+        "weight": 3.78,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -593,29 +593,29 @@
       {
         "code": "2891",
         "name": "中信金",
-        "quantity": 481458488,
-        "zhang": 481458,
-        "weight": 3.89,
+        "quantity": 482912558,
+        "zhang": 482912,
+        "weight": 3.77,
         "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "3231",
-        "name": "緯創",
-        "quantity": 172073031,
-        "zhang": 172073,
-        "weight": 3.55,
-        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
         "code": "2382",
         "name": "廣達",
-        "quantity": 93250330,
-        "zhang": 93250,
-        "weight": 3.52,
+        "quantity": 93529345,
+        "zhang": 93529,
+        "weight": 3.53,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "quantity": 172588121,
+        "zhang": 172588,
+        "weight": 3.53,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -623,9 +623,9 @@
       {
         "code": "2408",
         "name": "南亞科",
-        "quantity": 73427008,
-        "zhang": 73427,
-        "weight": 2.99,
+        "quantity": 73650448,
+        "zhang": 73650,
+        "weight": 3.16,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -633,9 +633,9 @@
       {
         "code": "1216",
         "name": "統一",
-        "quantity": 257732831,
-        "zhang": 257732,
-        "weight": 2.95,
+        "quantity": 258579471,
+        "zhang": 258579,
+        "weight": 2.86,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -643,9 +643,19 @@
       {
         "code": "3045",
         "name": "台灣大",
-        "quantity": 152835977,
-        "zhang": 152835,
-        "weight": 2.93,
+        "quantity": 153301287,
+        "zhang": 153301,
+        "weight": 2.84,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2344",
+        "name": "華邦電",
+        "quantity": 187033428,
+        "zhang": 187033,
+        "weight": 2.74,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -653,9 +663,9 @@
       {
         "code": "4904",
         "name": "遠傳",
-        "quantity": 178885897,
-        "zhang": 178885,
-        "weight": 2.81,
+        "quantity": 179411627,
+        "zhang": 179411,
+        "weight": 2.67,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -663,9 +673,9 @@
       {
         "code": "2884",
         "name": "玉山金",
-        "quantity": 494172507,
-        "zhang": 494172,
-        "weight": 2.72,
+        "quantity": 495655457,
+        "zhang": 495655,
+        "weight": 2.65,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -673,49 +683,39 @@
       {
         "code": "2883",
         "name": "凱基金",
-        "quantity": 675365011,
-        "zhang": 675365,
-        "weight": 2.66,
+        "quantity": 677371981,
+        "zhang": 677371,
+        "weight": 2.61,
         "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2885",
-        "name": "元大金",
-        "quantity": 318292193,
-        "zhang": 318292,
-        "weight": 2.56,
-        "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2344",
-        "name": "華邦電",
-        "quantity": 186465138,
-        "zhang": 186465,
-        "weight": 2.55,
-        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
         "code": "2379",
         "name": "瑞昱",
-        "quantity": 26279944,
-        "zhang": 26279,
-        "weight": 2.42,
+        "quantity": 26359174,
+        "zhang": 26359,
+        "weight": 2.52,
         "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2885",
+        "name": "元大金",
+        "quantity": 319242383,
+        "zhang": 319242,
+        "weight": 2.51,
+        "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
         "code": "2887",
         "name": "台新新光金",
-        "quantity": 559121936,
-        "zhang": 559121,
-        "weight": 2.39,
+        "quantity": 560756981,
+        "zhang": 560756,
+        "weight": 2.36,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -723,9 +723,9 @@
       {
         "code": "2317",
         "name": "鴻海",
-        "quantity": 73160642,
-        "zhang": 73160,
-        "weight": 2.2,
+        "quantity": 73378857,
+        "zhang": 73378,
+        "weight": 2.23,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -733,9 +733,9 @@
       {
         "code": "2301",
         "name": "光寶科",
-        "quantity": 76947188,
-        "zhang": 76947,
-        "weight": 2.09,
+        "quantity": 77177373,
+        "zhang": 77177,
+        "weight": 2.15,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -743,9 +743,9 @@
       {
         "code": "3034",
         "name": "聯詠",
-        "quantity": 30563380,
-        "zhang": 30563,
-        "weight": 1.91,
+        "quantity": 30656955,
+        "zhang": 30656,
+        "weight": 1.88,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -753,9 +753,9 @@
       {
         "code": "3044",
         "name": "健鼎",
-        "quantity": 26402300,
-        "zhang": 26402,
-        "weight": 1.83,
+        "quantity": 26483145,
+        "zhang": 26483,
+        "weight": 1.88,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -763,9 +763,9 @@
       {
         "code": "2618",
         "name": "長榮航",
-        "quantity": 269776914,
-        "zhang": 269776,
-        "weight": 1.71,
+        "quantity": 270607879,
+        "zhang": 270607,
+        "weight": 1.72,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -773,19 +773,9 @@
       {
         "code": "5876",
         "name": "上海商銀",
-        "quantity": 236752421,
-        "zhang": 236752,
-        "weight": 1.7,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "4938",
-        "name": "和碩",
-        "quantity": 133684935,
-        "zhang": 133684,
-        "weight": 1.54,
+        "quantity": 237466441,
+        "zhang": 237466,
+        "weight": 1.72,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -793,8 +783,18 @@
       {
         "code": "3036",
         "name": "文曄",
-        "quantity": 64774771,
-        "zhang": 64774,
+        "quantity": 64965341,
+        "zhang": 64965,
+        "weight": 1.65,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "4938",
+        "name": "和碩",
+        "quantity": 134075860,
+        "zhang": 134075,
         "weight": 1.53,
         "is_financial": false,
         "item_type": "stock",
@@ -803,19 +803,9 @@
       {
         "code": "2303",
         "name": "聯電",
-        "quantity": 115879407,
-        "zhang": 115879,
-        "weight": 1.35,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "3711",
-        "name": "日月光投控",
-        "quantity": 17390343,
-        "zhang": 17390,
-        "weight": 1.23,
+        "quantity": 116236322,
+        "zhang": 116236,
+        "weight": 1.37,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -823,9 +813,19 @@
       {
         "code": "2454",
         "name": "聯發科",
-        "quantity": 2444273,
-        "zhang": 2444,
-        "weight": 1.2,
+        "quantity": 2451683,
+        "zhang": 2451,
+        "weight": 1.23,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控",
+        "quantity": 17444493,
+        "zhang": 17444,
+        "weight": 1.23,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -833,9 +833,9 @@
       {
         "code": "2376",
         "name": "技嘉",
-        "quantity": 33729378,
-        "zhang": 33729,
-        "weight": 1.01,
+        "quantity": 33832453,
+        "zhang": 33832,
+        "weight": 1.07,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -843,9 +843,9 @@
       {
         "code": "6239",
         "name": "力成",
-        "quantity": 37230472,
-        "zhang": 37230,
-        "weight": 0.98,
+        "quantity": 37344092,
+        "zhang": 37344,
+        "weight": 0.99,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -853,9 +853,9 @@
       {
         "code": "2356",
         "name": "英業達",
-        "quantity": 170604529,
-        "zhang": 170604,
-        "weight": 0.97,
+        "quantity": 171139094,
+        "zhang": 171139,
+        "weight": 0.98,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -863,9 +863,9 @@
       {
         "code": "3702",
         "name": "大聯大",
-        "quantity": 81110070,
-        "zhang": 81110,
-        "weight": 0.93,
+        "quantity": 81362960,
+        "zhang": 81362,
+        "weight": 0.97,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -873,9 +873,9 @@
       {
         "code": "2347",
         "name": "聯強",
-        "quantity": 86211034,
-        "zhang": 86211,
-        "weight": 0.91,
+        "quantity": 86481119,
+        "zhang": 86481,
+        "weight": 0.9,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -883,8 +883,18 @@
       {
         "code": "2474",
         "name": "可成",
-        "quantity": 27483983,
-        "zhang": 27483,
+        "quantity": 27564353,
+        "zhang": 27564,
+        "weight": 0.82,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "quantity": 24293581,
+        "zhang": 24293,
         "weight": 0.81,
         "is_financial": false,
         "item_type": "stock",
@@ -893,39 +903,9 @@
       {
         "code": "2449",
         "name": "京元電子",
-        "quantity": 35132615,
-        "zhang": 35132,
-        "weight": 0.78,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "1102",
-        "name": "亞泥",
-        "quantity": 162125902,
-        "zhang": 162125,
-        "weight": 0.76,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2027",
-        "name": "大成鋼",
-        "quantity": 117504872,
-        "zhang": 117504,
-        "weight": 0.75,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "6285",
-        "name": "啟碁",
-        "quantity": 24215301,
-        "zhang": 24215,
-        "weight": 0.75,
+        "quantity": 35242055,
+        "zhang": 35242,
+        "weight": 0.79,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -933,9 +913,29 @@
       {
         "code": "2324",
         "name": "仁寶",
-        "quantity": 217659012,
-        "zhang": 217659,
-        "weight": 0.74,
+        "quantity": 218329427,
+        "zhang": 218329,
+        "weight": 0.76,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "1102",
+        "name": "亞泥",
+        "quantity": 162631397,
+        "zhang": 162631,
+        "weight": 0.75,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2027",
+        "name": "大成鋼",
+        "quantity": 117866727,
+        "zhang": 117866,
+        "weight": 0.75,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -943,9 +943,9 @@
       {
         "code": "2377",
         "name": "微星",
-        "quantity": 42242172,
-        "zhang": 42242,
-        "weight": 0.7,
+        "quantity": 42374887,
+        "zhang": 42374,
+        "weight": 0.73,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -953,9 +953,9 @@
       {
         "code": "2105",
         "name": "正新",
-        "quantity": 158263211,
-        "zhang": 158263,
-        "weight": 0.66,
+        "quantity": 158261961,
+        "zhang": 158261,
+        "weight": 0.65,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -963,29 +963,9 @@
       {
         "code": "2353",
         "name": "宏碁",
-        "quantity": 150174104,
-        "zhang": 150174,
-        "weight": 0.59,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2385",
-        "name": "群光",
-        "quantity": 35569309,
-        "zhang": 35569,
-        "weight": 0.49,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "3023",
-        "name": "信邦",
-        "quantity": 12019669,
-        "zhang": 12019,
-        "weight": 0.49,
+        "quantity": 150636659,
+        "zhang": 150636,
+        "weight": 0.61,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -993,9 +973,19 @@
       {
         "code": "1513",
         "name": "中興電",
-        "quantity": 24625438,
-        "zhang": 24625,
-        "weight": 0.47,
+        "quantity": 24697448,
+        "zhang": 24697,
+        "weight": 0.48,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2385",
+        "name": "群光",
+        "quantity": 35687109,
+        "zhang": 35687,
+        "weight": 0.48,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1003,8 +993,18 @@
       {
         "code": "3005",
         "name": "神基",
-        "quantity": 31803846,
-        "zhang": 31803,
+        "quantity": 31904641,
+        "zhang": 31904,
+        "weight": 0.48,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3023",
+        "name": "信邦",
+        "quantity": 12058524,
+        "zhang": 12058,
         "weight": 0.47,
         "is_financial": false,
         "item_type": "stock",
@@ -1013,9 +1013,9 @@
       {
         "code": "9904",
         "name": "寶成",
-        "quantity": 117928234,
-        "zhang": 117928,
-        "weight": 0.42,
+        "quantity": 118310039,
+        "zhang": 118310,
+        "weight": 0.4,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1023,9 +1023,9 @@
       {
         "code": "2645",
         "name": "長榮航太",
-        "quantity": 14489813,
-        "zhang": 14489,
-        "weight": 0.33,
+        "quantity": 14535128,
+        "zhang": 14535,
+        "weight": 0.32,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1042,17 +1042,17 @@
         "contract_month": "202701"
       }
     ],
-    "aum": "7,040.01 億"
+    "aum": "6,861.68 億"
   },
   "006208": {
-    "date": "2026/12/15",
+    "date": "2026/12/16",
     "holdings": [
       {
         "code": "WTXF7F",
         "name": "2027/01台股指數期貨",
-        "quantity": 278,
+        "quantity": 356,
         "zhang": 0,
-        "weight": 0.5333,
+        "weight": 0.6837,
         "is_financial": false,
         "item_type": "futures",
         "display_unit": "口",
@@ -1063,7 +1063,7 @@
         "name": "台積電",
         "quantity": 112920064,
         "zhang": 112920,
-        "weight": 59.9442,
+        "weight": 59.3361,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1073,7 +1073,7 @@
         "name": "聯發科",
         "quantity": 6812042,
         "zhang": 6812,
-        "weight": 6.0661,
+        "weight": 6.2198,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1083,7 +1083,7 @@
         "name": "鴻海",
         "quantity": 56501679,
         "zhang": 56501,
-        "weight": 3.0894,
+        "weight": 3.1159,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1093,7 +1093,7 @@
         "name": "台達電",
         "quantity": 8934581,
         "zhang": 8934,
-        "weight": 2.1793,
+        "weight": 2.2567,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1103,7 +1103,7 @@
         "name": "日月光投控",
         "quantity": 15352577,
         "zhang": 15352,
-        "weight": 1.9661,
+        "weight": 1.9649,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1113,7 +1113,7 @@
         "name": "台光電",
         "quantity": 1345000,
         "zhang": 1345,
-        "weight": 1.2673,
+        "weight": 1.3207,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1123,7 +1123,7 @@
         "name": "富邦金",
         "quantity": 38594543,
         "zhang": 38594,
-        "weight": 1.2036,
+        "weight": 1.2298,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1133,18 +1133,8 @@
         "name": "中信金",
         "quantity": 81861506,
         "zhang": 81861,
-        "weight": 1.2015,
+        "weight": 1.1627,
         "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2303",
-        "name": "聯電",
-        "quantity": 53973891,
-        "zhang": 53973,
-        "weight": 1.1417,
-        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
@@ -1153,7 +1143,17 @@
         "name": "南亞",
         "quantity": 22793502,
         "zhang": 22793,
-        "weight": 1.1283,
+        "weight": 1.1621,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "quantity": 53973891,
+        "zhang": 53973,
+        "weight": 1.1597,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1163,7 +1163,7 @@
         "name": "國泰金",
         "quantity": 44130200,
         "zhang": 44130,
-        "weight": 1.0612,
+        "weight": 1.0423,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1173,7 +1173,7 @@
         "name": "智邦",
         "quantity": 2291000,
         "zhang": 2291,
-        "weight": 0.9638,
+        "weight": 1.0131,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1183,7 +1183,7 @@
         "name": "欣興",
         "quantity": 6104000,
         "zhang": 6104,
-        "weight": 0.9137,
+        "weight": 0.9479,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1193,7 +1193,17 @@
         "name": "奇鋐",
         "quantity": 1480000,
         "zhang": 1480,
-        "weight": 0.8661,
+        "weight": 0.9085,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2382",
+        "name": "廣達",
+        "quantity": 12230301,
+        "zhang": 12230,
+        "weight": 0.8399,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1203,18 +1213,8 @@
         "name": "台新新光金",
         "quantity": 108439005,
         "zhang": 108439,
-        "weight": 0.8418,
+        "weight": 0.8279,
         "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2382",
-        "name": "廣達",
-        "quantity": 12230301,
-        "zhang": 12230,
-        "weight": 0.8391,
-        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
@@ -1223,7 +1223,7 @@
         "name": "中華電",
         "quantity": 17654072,
         "zhang": 17654,
-        "weight": 0.8083,
+        "weight": 0.7967,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1233,7 +1233,7 @@
         "name": "元大金",
         "quantity": 53060834,
         "zhang": 53060,
-        "weight": 0.7746,
+        "weight": 0.7591,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1243,7 +1243,7 @@
         "name": "玉山金",
         "quantity": 73952867,
         "zhang": 73952,
-        "weight": 0.738,
+        "weight": 0.7194,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1253,7 +1253,7 @@
         "name": "兆豐金",
         "quantity": 54691130,
         "zhang": 54691,
-        "weight": 0.6822,
+        "weight": 0.6679,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1263,18 +1263,8 @@
         "name": "國巨*",
         "quantity": 7286728,
         "zhang": 7286,
-        "weight": 0.6382,
+        "weight": 0.6378,
         "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2890",
-        "name": "永豐金",
-        "quantity": 62708134,
-        "zhang": 62708,
-        "weight": 0.5933,
-        "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
       },
@@ -1283,7 +1273,7 @@
         "name": "創意",
         "quantity": 371000,
         "zhang": 371,
-        "weight": 0.5913,
+        "weight": 0.6374,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1293,7 +1283,37 @@
         "name": "華碩",
         "quantity": 3122657,
         "zhang": 3122,
-        "weight": 0.5909,
+        "weight": 0.5986,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "quantity": 62708134,
+        "zhang": 62708,
+        "weight": 0.5652,
+        "is_financial": true,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "6669",
+        "name": "緯穎",
+        "quantity": 1434085,
+        "zhang": 1434,
+        "weight": 0.5614,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "quantity": 403000,
+        "zhang": 403,
+        "weight": 0.5246,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1303,17 +1323,7 @@
         "name": "緯創",
         "quantity": 13972000,
         "zhang": 13972,
-        "weight": 0.5229,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "6669",
-        "name": "緯穎",
-        "quantity": 1434085,
-        "zhang": 1434,
-        "weight": 0.5214,
+        "weight": 0.5197,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1323,27 +1333,17 @@
         "name": "凱基金",
         "quantity": 72869545,
         "zhang": 72869,
-        "weight": 0.5212,
+        "weight": 0.5099,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "3653",
-        "name": "健策",
-        "quantity": 403000,
-        "zhang": 403,
-        "weight": 0.5134,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "1216",
-        "name": "統一",
-        "quantity": 22864765,
-        "zhang": 22864,
-        "weight": 0.4758,
+        "code": "2408",
+        "name": "南亞科",
+        "quantity": 5968000,
+        "zhang": 5968,
+        "weight": 0.4657,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1353,7 +1353,7 @@
         "name": "第一金",
         "quantity": 51824640,
         "zhang": 51824,
-        "weight": 0.4711,
+        "weight": 0.4651,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1363,18 +1363,18 @@
         "name": "藥華藥",
         "quantity": 1462000,
         "zhang": 1462,
-        "weight": 0.4695,
+        "weight": 0.4639,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "2880",
-        "name": "華南金",
-        "quantity": 42963416,
-        "zhang": 42963,
-        "weight": 0.4601,
-        "is_financial": true,
+        "code": "1216",
+        "name": "統一",
+        "quantity": 22864765,
+        "zhang": 22864,
+        "weight": 0.4603,
+        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
@@ -1383,7 +1383,7 @@
         "name": "光寶科",
         "quantity": 9050000,
         "zhang": 9050,
-        "weight": 0.4467,
+        "weight": 0.4578,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1393,18 +1393,18 @@
         "name": "大立光",
         "quantity": 433468,
         "zhang": 433,
-        "weight": 0.4458,
+        "weight": 0.4566,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "2408",
-        "name": "南亞科",
-        "quantity": 5968000,
-        "zhang": 5968,
-        "weight": 0.4411,
-        "is_financial": false,
+        "code": "2880",
+        "name": "華南金",
+        "quantity": 42963416,
+        "zhang": 42963,
+        "weight": 0.4358,
+        "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
       },
@@ -1413,27 +1413,7 @@
         "name": "致茂",
         "quantity": 1705000,
         "zhang": 1705,
-        "weight": 0.4258,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2059",
-        "name": "川湖",
-        "quantity": 255000,
-        "zhang": 255,
-        "weight": 0.3749,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2395",
-        "name": "研華",
-        "quantity": 2132538,
-        "zhang": 2132,
-        "weight": 0.3735,
+        "weight": 0.4124,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1443,17 +1423,27 @@
         "name": "華邦電",
         "quantity": 14314000,
         "zhang": 14314,
-        "weight": 0.3552,
+        "weight": 0.3816,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "2603",
-        "name": "長榮",
-        "quantity": 5026000,
-        "zhang": 5026,
-        "weight": 0.3295,
+        "code": "2395",
+        "name": "研華",
+        "quantity": 2132538,
+        "zhang": 2132,
+        "weight": 0.3811,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2059",
+        "name": "川湖",
+        "quantity": 255000,
+        "zhang": 255,
+        "weight": 0.3747,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1463,17 +1453,17 @@
         "name": "合庫金",
         "quantity": 49650411,
         "zhang": 49650,
-        "weight": 0.3281,
+        "weight": 0.3203,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "3665",
-        "name": "貿聯-KY",
-        "quantity": 827000,
-        "zhang": 827,
-        "weight": 0.2699,
+        "code": "2603",
+        "name": "長榮",
+        "quantity": 5026000,
+        "zhang": 5026,
+        "weight": 0.3183,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1483,7 +1473,17 @@
         "name": "金像電",
         "quantity": 1610000,
         "zhang": 1610,
-        "weight": 0.2662,
+        "weight": 0.2734,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3665",
+        "name": "貿聯-KY",
+        "quantity": 827000,
+        "zhang": 827,
+        "weight": 0.271,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1493,7 +1493,7 @@
         "name": "臻鼎-KY",
         "quantity": 3654000,
         "zhang": 3654,
-        "weight": 0.2613,
+        "weight": 0.2704,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1503,7 +1503,7 @@
         "name": "遠傳",
         "quantity": 8208506,
         "zhang": 8208,
-        "weight": 0.2342,
+        "weight": 0.222,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1513,7 +1513,7 @@
         "name": "台灣大",
         "quantity": 6538368,
         "zhang": 6538,
-        "weight": 0.2273,
+        "weight": 0.2202,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1523,7 +1523,7 @@
         "name": "京元電子",
         "quantity": 5267950,
         "zhang": 5267,
-        "weight": 0.2111,
+        "weight": 0.2144,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1533,7 +1533,7 @@
         "name": "鴻勁",
         "quantity": 263000,
         "zhang": 263,
-        "weight": 0.1804,
+        "weight": 0.1942,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1543,7 +1543,7 @@
         "name": "南電",
         "quantity": 1159000,
         "zhang": 1159,
-        "weight": 0.1487,
+        "weight": 0.1516,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1553,19 +1553,19 @@
         "name": "台塑化",
         "quantity": 5308203,
         "zhang": 5308,
-        "weight": 0.0998,
+        "weight": 0.0966,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       }
     ],
-    "aum": "3,866.68 億"
+    "aum": "3,767.50 億"
   },
   "00878": {
     "date": "2026/12/16",
     "holdings": [],
     "error": "Page.goto: Timeout 50000ms exceeded.\nCall log:\n  - navigating to \"https://www.cmoney.tw/etf/tw/00878/fundholding\", waiting until \"networkidle\"\n",
-    "aum": "5,642.43 億"
+    "aum": "5,522.85 億"
   },
   "00919": {
     "date": "2026/12/16",
@@ -1575,7 +1575,7 @@
         "name": "富邦金",
         "quantity": 640350000,
         "zhang": 640350,
-        "weight": 13.58,
+        "weight": 14.59,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1585,7 +1585,7 @@
         "name": "國泰金",
         "quantity": 751420000,
         "zhang": 751420,
-        "weight": 12.29,
+        "weight": 12.69,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1595,7 +1595,7 @@
         "name": "廣達",
         "quantity": 209110000,
         "zhang": 209110,
-        "weight": 9.76,
+        "weight": 10.27,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1603,9 +1603,9 @@
       {
         "code": "2891",
         "name": "中信金",
-        "quantity": 941537000,
-        "zhang": 941537,
-        "weight": 9.4,
+        "quantity": 887537000,
+        "zhang": 887537,
+        "weight": 9.01,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1613,20 +1613,10 @@
       {
         "code": "2887",
         "name": "台新新光金",
-        "quantity": 1406002000,
-        "zhang": 1406002,
-        "weight": 7.42,
+        "quantity": 1443002000,
+        "zhang": 1443002,
+        "weight": 7.88,
         "is_financial": true,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "2603",
-        "name": "長榮",
-        "quantity": 127833000,
-        "zhang": 127833,
-        "weight": 5.7,
-        "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
@@ -1635,7 +1625,17 @@
         "name": "華碩",
         "quantity": 43780000,
         "zhang": 43780,
-        "weight": 5.63,
+        "weight": 6.0,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2603",
+        "name": "長榮",
+        "quantity": 131033000,
+        "zhang": 131033,
+        "weight": 5.94,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1643,9 +1643,9 @@
       {
         "code": "2883",
         "name": "凱基金",
-        "quantity": 995620000,
-        "zhang": 995620,
-        "weight": 4.84,
+        "quantity": 1035570000,
+        "zhang": 1035570,
+        "weight": 5.18,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1655,7 +1655,7 @@
         "name": "聯詠",
         "quantity": 36385000,
         "zhang": 36385,
-        "weight": 2.8,
+        "weight": 2.9,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1663,9 +1663,9 @@
       {
         "code": "4938",
         "name": "和碩",
-        "quantity": 167460000,
-        "zhang": 167460,
-        "weight": 2.38,
+        "quantity": 167860000,
+        "zhang": 167860,
+        "weight": 2.49,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1673,9 +1673,9 @@
       {
         "code": "2379",
         "name": "瑞昱",
-        "quantity": 17610000,
-        "zhang": 17610,
-        "weight": 2.0,
+        "quantity": 15410000,
+        "zhang": 15410,
+        "weight": 1.92,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1683,9 +1683,9 @@
       {
         "code": "5871",
         "name": "中租-KY",
-        "quantity": 95180000,
-        "zhang": 95180,
-        "weight": 1.61,
+        "quantity": 96380000,
+        "zhang": 96380,
+        "weight": 1.67,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1693,9 +1693,9 @@
       {
         "code": "2618",
         "name": "長榮航",
-        "quantity": 202954000,
-        "zhang": 202954,
-        "weight": 1.59,
+        "quantity": 177594000,
+        "zhang": 177594,
+        "weight": 1.47,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1703,9 +1703,9 @@
       {
         "code": "3293",
         "name": "鈊象",
-        "quantity": 9200000,
-        "zhang": 9200,
-        "weight": 1.31,
+        "quantity": 8050000,
+        "zhang": 8050,
+        "weight": 1.19,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1713,9 +1713,9 @@
       {
         "code": "2347",
         "name": "聯強",
-        "quantity": 80880000,
-        "zhang": 80880,
-        "weight": 1.05,
+        "quantity": 81680000,
+        "zhang": 81680,
+        "weight": 1.11,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1723,9 +1723,9 @@
       {
         "code": "2855",
         "name": "統一證",
-        "quantity": 119070000,
-        "zhang": 119070,
-        "weight": 1.02,
+        "quantity": 119870000,
+        "zhang": 119870,
+        "weight": 1.06,
         "is_financial": true,
         "item_type": "stock",
         "display_unit": "張"
@@ -1735,7 +1735,7 @@
         "name": "遠東新",
         "quantity": 225010000,
         "zhang": 225010,
-        "weight": 1.02,
+        "weight": 1.06,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1743,9 +1743,9 @@
       {
         "code": "2474",
         "name": "可成",
-        "quantity": 26720000,
-        "zhang": 26720,
-        "weight": 0.98,
+        "quantity": 26920000,
+        "zhang": 26920,
+        "weight": 1.04,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1755,7 +1755,7 @@
         "name": "遠雄",
         "quantity": 75689000,
         "zhang": 75689,
-        "weight": 0.82,
+        "weight": 0.85,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1765,7 +1765,7 @@
         "name": "聚陽",
         "quantity": 15650000,
         "zhang": 15650,
-        "weight": 0.75,
+        "weight": 0.8,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1775,7 +1775,7 @@
         "name": "國產",
         "quantity": 117699000,
         "zhang": 117699,
-        "weight": 0.67,
+        "weight": 0.7,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1783,9 +1783,9 @@
       {
         "code": "2105",
         "name": "正新",
-        "quantity": 128860000,
-        "zhang": 128860,
-        "weight": 0.67,
+        "quantity": 129160000,
+        "zhang": 129160,
+        "weight": 0.69,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1793,9 +1793,9 @@
       {
         "code": "2542",
         "name": "興富發",
-        "quantity": 90820000,
-        "zhang": 90820,
-        "weight": 0.64,
+        "quantity": 93820000,
+        "zhang": 93820,
+        "weight": 0.66,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1805,7 +1805,7 @@
         "name": "群光",
         "quantity": 36590000,
         "zhang": 36590,
-        "weight": 0.62,
+        "weight": 0.64,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1813,8 +1813,18 @@
       {
         "code": "2637",
         "name": "慧洋-KY",
-        "quantity": 37390000,
-        "zhang": 37390,
+        "quantity": 37790000,
+        "zhang": 37790,
+        "weight": 0.61,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "8112",
+        "name": "至上",
+        "quantity": 42122899,
+        "zhang": 42122,
         "weight": 0.59,
         "is_financial": false,
         "item_type": "stock",
@@ -1823,19 +1833,9 @@
       {
         "code": "2597",
         "name": "潤弘",
-        "quantity": 16500000,
-        "zhang": 16500,
-        "weight": 0.57,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "8112",
-        "name": "至上",
-        "quantity": 41122899,
-        "zhang": 41122,
-        "weight": 0.54,
+        "quantity": 16620000,
+        "zhang": 16620,
+        "weight": 0.59,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1843,19 +1843,9 @@
       {
         "code": "2606",
         "name": "裕民",
-        "quantity": 44103000,
-        "zhang": 44103,
-        "weight": 0.51,
-        "is_financial": false,
-        "item_type": "stock",
-        "display_unit": "張"
-      },
-      {
-        "code": "8454",
-        "name": "富邦媒",
-        "quantity": 12748000,
-        "zhang": 12748,
-        "weight": 0.45,
+        "quantity": 44703000,
+        "zhang": 44703,
+        "weight": 0.54,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1865,7 +1855,17 @@
         "name": "新普",
         "quantity": 9114000,
         "zhang": 9114,
-        "weight": 0.45,
+        "weight": 0.48,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "8454",
+        "name": "富邦媒",
+        "quantity": 12848000,
+        "zhang": 12848,
+        "weight": 0.48,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1873,9 +1873,9 @@
       {
         "code": "6670",
         "name": "復盛應用",
-        "quantity": 8860000,
-        "zhang": 8860,
-        "weight": 0.45,
+        "quantity": 8920000,
+        "zhang": 8920,
+        "weight": 0.46,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1883,9 +1883,9 @@
       {
         "code": "9910",
         "name": "豐泰",
-        "quantity": 45650000,
-        "zhang": 45650,
-        "weight": 0.44,
+        "quantity": 46050000,
+        "zhang": 46050,
+        "weight": 0.46,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1893,9 +1893,9 @@
       {
         "code": "1210",
         "name": "大成",
-        "quantity": 44000000,
-        "zhang": 44000,
-        "weight": 0.42,
+        "quantity": 44160000,
+        "zhang": 44160,
+        "weight": 0.43,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1903,9 +1903,9 @@
       {
         "code": "9941",
         "name": "裕融",
-        "quantity": 33288800,
-        "zhang": 33288,
-        "weight": 0.41,
+        "quantity": 33588800,
+        "zhang": 33588,
+        "weight": 0.42,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1915,7 +1915,7 @@
         "name": "東陽",
         "quantity": 30710000,
         "zhang": 30710,
-        "weight": 0.39,
+        "weight": 0.4,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1923,19 +1923,39 @@
       {
         "code": "2458",
         "name": "義隆",
-        "quantity": 18500000,
-        "zhang": 18500,
-        "weight": 0.35,
+        "quantity": 18800000,
+        "zhang": 18800,
+        "weight": 0.37,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       },
       {
-        "code": "6890",
-        "name": "來億-KY",
-        "quantity": 11351000,
-        "zhang": 11351,
-        "weight": 0.22,
+        "code": "3702",
+        "name": "大聯大",
+        "quantity": 15000000,
+        "zhang": 15000,
+        "weight": 0.23,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "quantity": 6916000,
+        "zhang": 6916,
+        "weight": 0.23,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "quantity": 5500000,
+        "zhang": 5500,
+        "weight": 0.23,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1943,9 +1963,19 @@
       {
         "code": "2211",
         "name": "長榮鋼",
-        "quantity": 17690000,
-        "zhang": 17690,
-        "weight": 0.22,
+        "quantity": 15480000,
+        "zhang": 15480,
+        "weight": 0.21,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "6890",
+        "name": "來億-KY",
+        "quantity": 9941000,
+        "zhang": 9941,
+        "weight": 0.2,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1953,9 +1983,9 @@
       {
         "code": "4915",
         "name": "致伸",
-        "quantity": 24696000,
-        "zhang": 24696,
-        "weight": 0.18,
+        "quantity": 21616000,
+        "zhang": 21616,
+        "weight": 0.17,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
@@ -1963,14 +1993,64 @@
       {
         "code": "4763",
         "name": "材料*-KY",
-        "quantity": 30800000,
-        "zhang": 30800,
-        "weight": 0.16,
+        "quantity": 26950000,
+        "zhang": 26950,
+        "weight": 0.15,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2548",
+        "name": "華固",
+        "quantity": 3830000,
+        "zhang": 3830,
+        "weight": 0.07,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "3260",
+        "name": "威剛",
+        "quantity": 1061000,
+        "zhang": 1061,
+        "weight": 0.06,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "8926",
+        "name": "台汽電",
+        "quantity": 4949000,
+        "zhang": 4949,
+        "weight": 0.05,
+        "is_financial": false,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2851",
+        "name": "中再保",
+        "quantity": 5660000,
+        "zhang": 5660,
+        "weight": 0.05,
+        "is_financial": true,
+        "item_type": "stock",
+        "display_unit": "張"
+      },
+      {
+        "code": "2451",
+        "name": "創見",
+        "quantity": 444000,
+        "zhang": 444,
+        "weight": 0.02,
         "is_financial": false,
         "item_type": "stock",
         "display_unit": "張"
       }
     ],
-    "aum": "5,637.29 億"
+    "aum": "5,539.77 億"
   }
 }
